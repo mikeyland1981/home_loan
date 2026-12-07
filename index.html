@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Loan Workbench</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.mjs"></script>
+<main>
+  <header><p>HOME FINANCING</p><h1>Home Loan Workbench</h1>
+  <p>Compare two loan offers using the same budget. Enter the terms from each lender’s quote.</p></header>
+  <form id="calculator">
+    <section aria-labelledby="budget-title">
+      <h2 id="budget-title">Your budget</h2>
+      <div id="budget" class="fields"></div>
+      <p>Affordability uses total debt-to-income and cash available. Estimates are for planning and do not determine eligibility.</p>
+    </section>
+    <div class="scenarios" id="scenarios"></div>
+    <button type="submit">Compare scenarios</button>
+  </form>
+  <section id="comparison" aria-labelledby="results-title">
+    <h2 id="results-title">Comparison</h2>
+    <p id="status" role="status"></p>
+    <div id="results" class="scroll" tabindex="0" role="region" aria-label="Comparison results"></div>
+  </section>
+</main>
+</html>
